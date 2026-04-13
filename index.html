@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flower Story 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="musicBtn">🎵 Play Music</button>
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section id="nameScene" class="scene active">
+  <h1>💖 A Special Message 💖</h1>
+  <input type="text" id="nameInput" placeholder="Enter her name..." />
+  <button onclick="startStory()">Start</button>
+  <button onclick="generateLink()">Copy Shareable Link</button>
+</section>
+
+<section id="scene1" class="scene">
+  <div class="sky"></div>
+  <div class="road"></div>
+
+  <div class="bike">
+    <svg viewBox="0 0 300 150" class="bike-svg">
+      <circle cx="70" cy="110" r="30" class="wheel"/>
+      <circle cx="220" cy="110" r="30" class="wheel"/>
+      <line x1="70" y1="110" x2="140" y2="60" stroke="black" stroke-width="4"/>
+      <line x1="140" y1="60" x2="220" y2="110" stroke="black" stroke-width="4"/>
+      <line x1="140" y1="60" x2="140" y2="110" stroke="black" stroke-width="4"/>
+      <circle cx="140" cy="30" r="10" fill="#ffb6c1"/>
+    </svg>
+  </div>
+
+  <h2 class="intro-text">A little journey for you... 💕</h2>
+</section>
+
+<section id="scene2" class="scene">
+  <h2 id="forName"></h2>
+  <h1>🌸 Pick a Flower 🌸</h1>
+  <div class="flower-grid">
+    <div class="flower" onclick="openLetter(0)">🌹</div>
+    <div class="flower" onclick="openLetter(1)">🌻</div>
+    <div class="flower" onclick="openLetter(2)">🌷</div>
+    <div class="flower" onclick="openLetter(3)">🌼</div>
+    <div class="flower" onclick="openLetter(4)">💐</div>
+    <div class="flower" onclick="openLetter(5)">🌺</div>
+  </div>
+</section>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <p id="message"></p>
+    <button onclick="closeLetter()">Back</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

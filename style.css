@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(#ffd6e0, #fff);
+}
+
+.scene {
+  height: 100vh;
+  width: 100%;
+  position: absolute;
+  opacity: 0;
+  transition: 1s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.scene.active {
+  opacity: 1;
+}
+
+.bike-svg {
+  width: 180px;
+  position: absolute;
+  bottom: 80px;
+  left: -200px;
+  animation: ride 5s linear forwards;
+}
+
+@keyframes ride {
+  from { left: -200px; }
+  to { left: 110%; }
+}
+
+.wheel {
+  stroke: black;
+  fill: none;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.flower-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.flower {
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.modal {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hidden { display:none; }
